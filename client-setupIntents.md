@@ -11,8 +11,8 @@ Invalid indents
 Thrown at : client.ts
 
 ## Examples
-`setupIntents(["all"]);`
-`setupIntents(["dm", "bans", "emojis", "guilds", "messagecontent"]);`
+* `setupIntents(["all"]);`
+* `setupIntents(["dm", "bans", "emojis", "guilds", "messagecontent"]);`
 
 ## Use
 This is used to convert string intents into GatewayIntentBits since if you are like me, I preferred being able to type in the strings instead.
