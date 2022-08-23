@@ -41,6 +41,8 @@ messagecontent
 `
 Client.ts/setupintents
 
+
+
 export function setupIntents(intents : Array<string>) {
     //? Creating the return intents array.
     var returnIntents : Array<GatewayIntentBits> = [];
@@ -181,4 +183,5 @@ export function setupIntents(intents : Array<string>) {
 
         throw new Error("Invalid intents.");
     }
-}`
+}
+`
