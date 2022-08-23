@@ -38,8 +38,7 @@ guilds
 messagecontent
 
 ## File code
-`
-export function setupIntents(intents : Array<string>) {
+`export function setupIntents(intents : Array<string>) {
     //? Creating the return intents array.
     var returnIntents : Array<GatewayIntentBits> = [];
     
