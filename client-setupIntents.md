@@ -38,10 +38,7 @@ guilds
 messagecontent
 
 ## File code
-`
 Client.ts/setupintents
-
-
 
 export function setupIntents(intents : Array<string>) {
     //? Creating the return intents array.
@@ -170,6 +167,15 @@ export function setupIntents(intents : Array<string>) {
             returnIntents.push(GatewayIntentBits.GuildWebhooks);  
             continue;    
         }
+        if(intents[i].toLowerCase() == 'voicestates') {
+            returnIntents.push(GatewayIntentBits.GuildVoiceStates);  
+            continue;    
+        }
+
+        if(intents[i].toLowerCase() == 'webhooks') {
+            returnIntents.push(GatewayIntentBits.GuildWebhooks);  
+            continue;    
+        }
 
         if(intents[i].toLowerCase() == 'guilds') {
             returnIntents.push(GatewayIntentBits.Guilds);  
@@ -184,4 +190,3 @@ export function setupIntents(intents : Array<string>) {
         throw new Error("Invalid intents.");
     }
 }
-`
