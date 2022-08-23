@@ -1,6 +1,11 @@
-# Welcome to the Wiki for this bot!
-This bot is a minecraft passthrough bot that also does discord functionality.
-Wiki will be updated soon, just not right now.
+# Welcome to the wiki for the bot!
+There will be two folders
+
+## Docs
+This folder will hold the things added into the bot, to help development.
+
+## Features
+Features of the bot, if you are trying to run this
 
 
-Made for the sbdoggos discord.
+Developed by SuzuDev. I dont have a copyright, but please leave credits to my work.
