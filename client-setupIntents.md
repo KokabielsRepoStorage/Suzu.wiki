@@ -39,6 +39,8 @@ messagecontent
 
 ## File code
 `
+Client.ts/setupintents
+
 export function setupIntents(intents : Array<string>) {
     //? Creating the return intents array.
     var returnIntents : Array<GatewayIntentBits> = [];
@@ -50,7 +52,29 @@ export function setupIntents(intents : Array<string>) {
     }
 
     //? Going throught the intents
-    for(var i = 0; i < intents.length; i++) {
+    for(var i        if(intents[i].toLowerCase() == 'voicestates') {
+            returnIntents.push(GatewayIntentBits.GuildVoiceStates);  
+            continue;    
+        }
+
+        if(intents[i].toLowerCase() == 'webhooks') {
+            returnIntents.push(GatewayIntentBits.GuildWebhooks);  
+            continue;    
+        }
+
+        if(intents[i].toLowerCase() == 'guilds') {
+            returnIntents.push(GatewayIntentBits.Guilds);  
+            continue;    
+        }
+
+        if(intents[i].toLowerCase() == 'messagecontent') {
+            returnIntents.push(GatewayIntentBits.MessageContent);  
+            continue;    
+        }
+
+        throw new Error("Invalid intents.");
+    }
+} = 0; i < intents.length; i++) {
         //? If the user sent the all intents, or the code set it to all.
         if(intents[i].toLowerCase() == 'all') {
             returnIntents.push(GatewayIntentBits.DirectMessageReactions);
@@ -135,9 +159,7 @@ export function setupIntents(intents : Array<string>) {
             returnIntents.push(GatewayIntentBits.GuildScheduledEvents);  
             continue;    
         }
-
-`
-`        if(intents[i].toLowerCase() == 'voicestates') {
+        if(intents[i].toLowerCase() == 'voicestates') {
             returnIntents.push(GatewayIntentBits.GuildVoiceStates);  
             continue;    
         }
