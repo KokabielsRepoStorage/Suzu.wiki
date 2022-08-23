@@ -79,7 +79,20 @@ export function setupIntents(intents : Array<string>) {
             returnIntents.push(GatewayIntentBits.DirectMessageReactions);
             returnIntents.push(GatewayIntentBits.DirectMessageTyping);
             returnIntents.push(GatewayIntentBits.DirectMessages);
-            returnIntents.push(GatewayIntentBits.GuildBans);
+                if(intents[i].toLowerCase() == 'guilds') {
+            returnIntents.push(GatewayIntentBits.Guilds);  
+            continue;    
+        }
+
+        if(intents[i].toLowerCase() == 'messagecontent') {
+            returnIntents.push(GatewayIntentBits.MessageContent);  
+            continue;    
+        }
+
+        throw new Error("Invalid intents.");
+    }
+}
+  returnIntents.push(GatewayIntentBits.GuildBans);
             returnIntents.push(GatewayIntentBits.GuildEmojisAndStickers);
             returnIntents.push(GatewayIntentBits.GuildIntegrations);
             returnIntents.push(GatewayIntentBits.GuildInvites);
@@ -189,4 +202,4 @@ export function setupIntents(intents : Array<string>) {
 
         throw new Error("Invalid intents.");
     }
-}
+}`
