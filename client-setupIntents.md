@@ -39,6 +39,8 @@ messagecontent
 
 ## File code
 `
+I dont know why it decides to not keep this part in it.
+
 
 export function setupIntents(intents : Array<string>) {
     //? Creating the return intents array.
